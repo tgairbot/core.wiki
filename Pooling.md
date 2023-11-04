@@ -12,6 +12,8 @@ import { Polling } from "@tgairbot/core";
 const TOKEN = "YOUR_TOKEN";
 
 const polling = new Polling(TOKEN, { /* ...polling options */ });
+
+polling.start().then();
 ```
 
 ## Polling options
