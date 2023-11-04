@@ -1,6 +1,6 @@
 # Methods
 
-Methods are an abstraction over the [Telegram API](https://core.telegram.org/bots/api#available-methods) for managing bots. To use it, you do not need to run a pooling or webhook. All methods described in the Telegram documentation are available and use similar parameters in the cameo case and identical typing.
+Methods are an abstraction over the [Telegram API](https://core.telegram.org/bots/api#available-methods) for managing bots. To use it, you do not need to run a pooling or webhook. All methods described in the Telegram documentation are available and use similar parameters in the camelcase and identical typing.
 
 ## Usage
 
