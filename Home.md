@@ -5,3 +5,4 @@
 * [Webhook](https://github.com/tgairbot/core/wiki/Webhook) 
 * [Methods](https://github.com/tgairbot/core/wiki/Methods)
 * [Handle update](https://github.com/tgairbot/core/wiki/Handle-updates)
+* [Bot](https://github.com/tgairbot/core/wiki/Bot)
