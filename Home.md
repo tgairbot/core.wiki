@@ -9,3 +9,4 @@
 
 ## Tools
 * [Filter](https://github.com/tgairbot/core/wiki/Filter)
+* [Middleware](https://github.com/tgairbot/core/wiki/Middleware)
