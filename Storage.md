@@ -5,7 +5,7 @@ The states are bound to the identId of the [request wrapper](https://github.com/
 Can be independently expanded for storage in permanent storage.
 
 ## useStorage
-The "useStorage" hook allows you to get the state context from the wrapper.
+The "useStorage" hook allows you to get the state context from the [wrapper](https://github.com/tgairbot/core/wiki/Wrapper).
 
 ```typescript
 import { UpdateHandler, useStorage } from "@tgairbot/core";
