@@ -1,6 +1,6 @@
 # Middleware
 
-You can use a hook <b>'useMiddleware'</b> to create middleware.  
+You can use a hook <b>'useMiddleware'</b> to create middleware.
 
 ## Usage
 
@@ -16,7 +16,7 @@ const methods = new Methods(TOKEN);
 
 polling.start().then();
 
-const startMiddleware = useMiddleware<"message">((wrapper, update, next) => {
+const startMiddleware = useMiddleware<"message">((wrapper, next) => {
     const isStart = filter(/\/start/, wrapper.data);
     if (!isStart) return;
 
@@ -40,13 +40,13 @@ UpdateHandler.onMessage(startMiddleware(onMessageCallback));
 You can also use chain middleware.
 
 ```typescript
-const firstMiddleware = useMiddleware<"message">((wrapper, update, next) => {
+const firstMiddleware = useMiddleware<"message">((wrapper, next) => {
     console.log("First middleware")
 
     next();
 });
 
-const secondMiddleware = useMiddleware<"message">((wrapper, update, next) => {
+const secondMiddleware = useMiddleware<"message">((wrapper, next) => {
     console.log("Second middleware")
 
     next();
