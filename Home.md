@@ -9,6 +9,7 @@
 
 ## Contexts
 * [Wrapper](https://github.com/tgairbot/core/wiki/Wrapper)
+* [Storage](https://github.com/tgairbot/core/wiki/Storage)
 
 ## Tools
 * [Filter](https://github.com/tgairbot/core/wiki/Filter)
