@@ -41,7 +41,7 @@ class CustomStorage extends BaseStorage {
         return super.setState(key, state);
     }
 
-    async getData(key: StateKey): Promise<any> {
+    getData(key: StateKey): Promise<any> {
         return super.getData(key);
     }
 
