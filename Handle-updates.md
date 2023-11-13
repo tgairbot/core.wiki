@@ -9,7 +9,7 @@ Note: To receive the update, [Pooling](https://github.com/tgairbot/core/wiki/Poo
 Easy to use:
 
 ```typescript
-import { Polling, UpdateHandler } from "@tgairbot/core";
+import { Polling, UpdateHandler, HandlerCallbackParams } from "@tgairbot/core";
 
 const TOKEN = "YOUR_TOKEN";
 
@@ -17,70 +17,70 @@ const polling = new Polling(TOKEN, { /* ...polling options */ });
 
 polling.start().then();
 
-UpdateHandler.onMessage(message => {
+UpdateHandler.onMessage((params: HandlerCallbackParams<"message">) => {
     /* handle callback */
 })
 ```
 
 Example for usage:
 ```typescript
-UpdateHandler.onUpdates((update: TgAirBot.Update) => {
+UpdateHandler.onUpdates((params: HandlerCallbackParams) => {
     /* handle all updates */
 });
 
-UpdateHandler.onMessage((message: TgAirBot.Message) => {
+UpdateHandler.onMessage((params: HandlerCallbackParams<"message">) => {
     /* handle message */
 });
 
-UpdateHandler.onEditedMessage((editedMessage: TgAirBot.Message) => {
+UpdateHandler.onEditedMessage((params: HandlerCallbackParams<"editedMessage">) => {
     /* handle edited message */
 });
 
-UpdateHandler.onChannelPost((channelPost: TgAirBot.Message) => {
+UpdateHandler.onChannelPost((params: HandlerCallbackParams<"channelPost">) => {
     /* handle channel post */
 });
 
-UpdateHandler.editedChannelPost((editedChannelPost: TgAirBot.Message) => {
+UpdateHandler.onEditedChannelPost((params: HandlerCallbackParams<"editedChannelPost">) => {
     /* handle edited channel post */
 });
 
-UpdateHandler.onPoll((poll: TgAirBot.Poll) => {
+UpdateHandler.onPoll((params: HandlerCallbackParams<"poll">) => {
     /* handle poll */
 });
 
-UpdateHandler.onPollAnswer((poll: TgAirBot.PollAnswer) => {
+UpdateHandler.onPollAnswer((params: HandlerCallbackParams<"pollAnswer">) => {
     /* handle poll answer */
 });
 
-UpdateHandler.onPreCheckoutQuery((preCheckoutQuery: TgAirBot.PreCheckoutQuery) => {
+UpdateHandler.onPreCheckoutQuery((params: HandlerCallbackParams<"preCheckoutQuery">) => {
     /* handle pre checkout query */
 });
 
-UpdateHandler.onShippingQuery((shippingQuery: TgAirBot.ShippingQuery) => {
+UpdateHandler.onShippingQuery((params: HandlerCallbackParams<"shippingQuery">) => {
     /* handle shipping query */
 });
 
-UpdateHandler.onCallbackQuery((callbackQuery: TgAirBot.CallbackQuery) => {
+UpdateHandler.onCallbackQuery((params: HandlerCallbackParams<"callbackQuery">) => {
     /* handle callback query */
 });
 
-UpdateHandler.onMyChatMember((chatMemberUpdated: TgAirBot.ChatMemberUpdated) => {
+UpdateHandler.onMyChatMember((params: HandlerCallbackParams<"myChatMember">) => {
     /* handle chat member updated */
 });
 
-UpdateHandler.onChatMember((chatMemberUpdated: TgAirBot.ChatMemberUpdated) => {
+UpdateHandler.onChatMember((params: HandlerCallbackParams<"chatMember">) => {
     /* handle chat member updated */
 });
 
-UpdateHandler.onChatJoinRequest((chatJoinRequest: TgAirBot.ChatJoinRequest) => {
+UpdateHandler.onChatJoinRequest((params: HandlerCallbackParams<"chatJoinRequest">) => {
     /* handle chat join request */
 });
 
-UpdateHandler.onInlineQuery((inlineQuery: TgAirBot.InlineQuery) => {
+UpdateHandler.onInlineQuery((params: HandlerCallbackParams<"inlineQuery">) => {
     /* handle inline query */
 });
 
-UpdateHandler.onChosenInlineResult((chosenInlineResult: TgAirBot.ChosenInlineResult) => {
+UpdateHandler.onChosenInlineResult((params: HandlerCallbackParams<"chosenInlineResult">) => {
     /* handle chosen inline result */
 });
 ```
