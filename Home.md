@@ -8,7 +8,7 @@
 * [Bot](https://github.com/tgairbot/core/wiki/Bot)
 
 ## Contexts
-* [Wrapper]()
+* [Wrapper](https://github.com/tgairbot/core/wiki/Wrapper)
 
 ## Tools
 * [Filter](https://github.com/tgairbot/core/wiki/Filter)
