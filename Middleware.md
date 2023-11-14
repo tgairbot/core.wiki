@@ -7,7 +7,7 @@ You can use a hook <b>'useMiddleware'</b> to create middleware.
 Easy to use:
 
 ```typescript
-import { filter, Polling, Methods, TgAirBot, UpdateHandler, useMiddleware } from "@tgairbot/core";
+import { useFilter, Polling, Methods, TgAirBot, UpdateHandler, useMiddleware } from "@tgairbot/core";
 
 const TOKEN = "YOUR_TOKEN";
 
@@ -17,7 +17,7 @@ const methods = new Methods(TOKEN);
 polling.start().then();
 
 const startMiddleware = useMiddleware<"message">((wrapper, next) => {
-    const isStart = filter(/\/start/, wrapper.data);
+    const isStart = useFilter(/\/start/, wrapper.data);
     if (!isStart) return;
 
     next();
